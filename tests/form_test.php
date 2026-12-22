@@ -23,6 +23,7 @@
  */
 
 namespace qtype_crossword;
+
 use qtype_crossword_test_helper;
 
 defined('MOODLE_INTERNAL') || die();
