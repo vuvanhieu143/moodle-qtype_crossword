@@ -1,5 +1,9 @@
 # Change log for the crossword question type
 
+## Changes in 1.3
+
+* This version is compatible with Moodle 5.2 and 5.3.
+
 ## Changes in 1.2
 
 * This version works with Moodle 5.2+.

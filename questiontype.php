@@ -41,13 +41,13 @@ class qtype_crossword extends question_type {
     private const WORD_FIELDS = ['answer', 'clue', 'orientation', 'startrow', 'startcolumn', 'feedback'];
 
     /** @var string The answer must be completely correct and must not be accents wrong */
-    const ACCENT_GRADING_STRICT = 'strict';
+    public const ACCENT_GRADING_STRICT = 'strict';
 
     /** @var string Accents errors are allowed, but points will be deducted. */
-    const ACCENT_GRADING_PENALTY = 'penalty';
+    public const ACCENT_GRADING_PENALTY = 'penalty';
 
     /** @var string Accents errors are allowed and the points will not be deducted. */
-    const ACCENT_GRADING_IGNORE = 'ignore';
+    public const ACCENT_GRADING_IGNORE = 'ignore';
 
     #[\Override]
     public function get_question_options($question): bool {
@@ -136,7 +136,7 @@ class qtype_crossword extends question_type {
             }
         }
 
-        if ($answercount < 1) { // Check there are at lest 1 word for crossword.
+        if ($answercount < 1) {
             $result->error = get_string('notenoughwords', 'qtype_crossword', '1');
             return $result;
         }

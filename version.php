@@ -25,10 +25,10 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'qtype_crossword';
-$plugin->version   = 2026070600;
-$plugin->requires  = 2025100600; // Requires Moodle 5.1.0.
-$plugin->release   = 'v1.2.0 for Moodle 5.2+';
-$plugin->supported = [501, 502];
+$plugin->version   = 2026122200;
+$plugin->requires  = 2026042000; // Requires Moodle 5.2.0.
+$plugin->release   = 'v1.3.0 for Moodle 5.2+';
+$plugin->supported = [502, 503];
 $plugin->maturity  = MATURITY_STABLE;
 
 $plugin->outestssufficient = true;

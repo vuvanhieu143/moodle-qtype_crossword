@@ -510,10 +510,12 @@ class qtype_crossword_edit_form extends question_edit_form {
         }
 
         // Based on the orientation, we will calculate the real word length.
-        if ($orientation) { // Down.
+        if ($orientation) {
+            // Down.
             $reallength = $answerlength + (int) $startrow;
             $allowlength = $griddata[$data['numrows']];
-        } else { // Across.
+        } else {
+            // Across.
             $reallength = $answerlength + (int) $startcolumn;
             $allowlength = $griddata[$data['numcolumns']];
         }
@@ -622,10 +624,12 @@ class qtype_crossword_edit_form extends question_edit_form {
         // Get answer length.
         $anwserlength = core_text::strlen($answer) - 1;
         // Work out the coordinate of second point.
-        if ($orientation) { // Down.
+        if ($orientation) {
+            // Down.
             $x2 = $x1;
             $y2 = $anwserlength + $y1;
-        } else { // Across.
+        } else {
+            // Across.
             $x2 = $anwserlength + $x1;
             $y2 = $y1;
         }

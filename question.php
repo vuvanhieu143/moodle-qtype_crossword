@@ -266,20 +266,16 @@ class qtype_crossword_question extends question_graded_automatically {
         if ($basemessage) {
             return $basemessage;
         }
-        if (
-            (int) $this->numrows !== (int) $otherversion->numrows ||
-            (int) $this->numcolumns !== (int) $otherversion->numcolumns ||
-            count($this->answers) !== count($otherversion->answers)
-        ) {
+        if ((int) $this->numrows !== (int) $otherversion->numrows ||
+                (int) $this->numcolumns !== (int) $otherversion->numcolumns ||
+                count($this->answers) !== count($otherversion->answers)) {
             return get_string('regradeissuestructurechanged', 'qtype_crossword');
         }
         foreach ($this->answers as $index => $answer) {
             $otheranswer = $otherversion->answers[$index];
-            if (
-                (int) $answer->startrow !== (int) $otheranswer->startrow ||
-                (int) $answer->startcolumn !== (int) $otheranswer->startcolumn ||
-                (bool) $answer->orientation !== (bool) $otheranswer->orientation
-            ) {
+            if ((int) $answer->startrow !== (int) $otheranswer->startrow ||
+                    (int) $answer->startcolumn !== (int) $otheranswer->startcolumn ||
+                    (bool) $answer->orientation !== (bool) $otheranswer->orientation) {
                 return get_string('regradeissuestructurechanged', 'qtype_crossword');
             }
         }
